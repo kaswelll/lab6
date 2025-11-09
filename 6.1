@@ -1,0 +1,17 @@
+p={}
+print ('введите номера телефонов в формате +Xxxxxxxxxxx')
+print ('Enter')
+while True:
+    pn=input('номер телефона: ')
+    if not pn:
+        break
+    if pn.startswith('+') and len(pn)>1 and pn[1].isdigit():
+        c=pn[:2]
+        np=pn[2:]
+        if c not in p:
+            p[c]=[]
+        p[c].append(np)
+    else:
+        print('введите номер в формате +Xxxxxxxxxxx')
+print ('Полученный словать: ')
+print (p)
