@@ -1,0 +1,12 @@
+print('введите список городов, которые объехал в 1 год: ')
+c1s= input()
+print('введите список городов, которые объехал во 2 год: ')
+c2s= input()
+c1=c1s.split()
+c2=c2s.split()
+setc1=set(c1)
+setc2=set(c2)
+if setc1.issubset(setc2):
+    print('да')
+else:
+    print('нет')
